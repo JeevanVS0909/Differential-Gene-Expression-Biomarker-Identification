@@ -1,0 +1,64 @@
+# ==========================
+# Python / Pip
+# ==========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.egg-info/
+
+# ==========================
+# R / RStudio
+# ==========================
+.Rhistory
+.RData
+.Rproj.user/
+*.RDataTmp*
+*.Ruserdata
+
+# ==========================
+# FastQC / Trimmomatic outputs
+# ==========================
+data/
+fastqc_output/
+fastqc_trimmed_output/
+trimmed_*.fastq
+
+# ==========================
+# Alignment / BAM / SAM
+# ==========================
+*.sam
+*.bam
+*.bai
+aligned.bam
+aligned_sorted.bam
+
+# ==========================
+# FeatureCounts / Quantification
+# ==========================
+featurecounts_output/
+normalization_output/
+signature_output/
+
+# ==========================
+# HISAT2 index
+# ==========================
+hisat2_index/
+
+# ==========================
+# Docker / system files
+# ==========================
+*.log
+*.tmp
+.DS_Store
+*.swp
+*.zip
+*.tar.gz
+
+# ==========================
+# Large genome / reference files (optional)
+# ==========================
+GRCh38_genome.fna
+gencode.v38.annotation.gtf
+gencode_refseq.gtf
